@@ -1,0 +1,12 @@
+What is Python?
+What is the difference between list and tuple?
+What is PEP 8?
+What to do to take user input in Python?
+What are Python keywords?
+What is the difference between == and is?
+What is a lambda function?
+What is the use of self in Python?
+What is the difference between append() and extend()?
+What is a module in Python?
+What is the output of print(2 ** 3)?
+Python is one of the most in-demand skills (LinkedIn, Indeed, Glassdoor rank it #1).Python powers ChatGPT, TensorFlow, PyTorch, and scikit-learn—key tools in AI.Python is one of the most in-demand skills (LinkedIN, Indeed).Python powers chatGPT, Tensorflow, PyTorch, and sci-kit-learn-key tools in AI.

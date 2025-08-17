@@ -1,0 +1,23 @@
+What is Python?
+Answer: Python is a high-level, interpreted, and general-purpose programming language known for its simplicity and readability. It supports multiple paradigms, including procedural, object-oriented, and functional programming.
+What is the difference between list and tuple?
+Answer: Lists are Mutable (can be modified), defined with [] but Tuples are Immutable (cannot be modified), defined with ().
+What is PEP 8?
+Answer: PEP 8 (Python Enhancement Proposal 8) is the official style guide for Python code, providing conventions for readability and consistency.
+What to do to take user input in Python?
+Answer: Using the input() function.
+What are Python keywords?
+Answer: Keywords are reserved words with special meanings (e.g., if, else, for, while, def, class).
+What is the difference between == and is?
+Answer: "==" checks value equality but "is" checks identity (memory location).
+What is a lambda function?
+Answer: A lambda is an anonymous, single-expression function.
+What is the use of self in Python?
+Answer: self refers to the instance of a class and is used to access its attributes and methods.
+What is the difference between append() and extend()?
+Answer:append() adds a single element to a list.extend() adds multiple elements (from an iterable).
+What is a module in Python?
+Answer: A module is a .py file containing Python code (functions, classes, variables) that can be imported.
+What is the output of print(2 ** 3)?
+Answer: 8 (because ** is the exponentiation operator).
+Python is one of the most in-demand skills (LinkedIn, Indeed, Glassdoor rank it #1).Python powers ChatGPT, TensorFlow, PyTorch, and scikit-learn—key tools in AI.Python is one of the most in-demand skills (LinkedIN, Indeed).Python powers chatGPT, Tensorflow, PyTorch, and sci-kit-learn-key tools in AI.Python is one of the most in-demand skills (LinkedIN, Indeed).Python powers chatGPT, Tensorflow, PyTorch, and sci-kit-learn-key tools in AI.
